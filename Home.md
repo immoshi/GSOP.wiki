@@ -31,15 +31,24 @@ Because android api has been updated. The camera api was updated to camera2 api.
 
 First, we need to know, there is two ways to use camera.The Android framework supports capturing images and video through the android.hardware.camera2 API or camera Intent. 
 So if we used camera2 we to used those classes:
-android.hardware.camera2
+
+[android.hardware.camera2](https://developer.android.com/reference/android/hardware/camera2/package-summary.html)
+
 This package is the primary API for controlling device cameras. It can be used to take pictures or videos when you are building a camera application.
+
 Camera
+
 This class is the older deprecated API for controlling device cameras.
+
 SurfaceView
+
 This class is used to present a live camera preview to the user.
+
 MediaRecorder
+
 This class is used to record video from the camera.
-[My implement of camera2](https://github.com/immoshi/GSOP/blob/master/MyCamera2.java).The code shows my idea.but is cannot work.(I still not figure out the reason.I only have two days to accept this chanllenge since i am too late to know about GSoC,sooorry T_T).As the camera component is a no visable component, we can not used surfaceview to show, so i use SurfaceTexture instead.
+
+[My implement of camera2](https://github.com/immoshi/GSOP/blob/master/MyCamera2.java). The code shows my idea.but is cannot work.(I still not figure out the reason.I only have two days to accept this chanllenge since i am too late to know about GSoC,sooorry T_T). As the camera component is a no visable component, we can not used surfaceview to show, so i use SurfaceTexture instead.
 Camera2 works in the following way:-
 
 1,CameraManager-We uses it to get all camera’s available in the device each having cameraId like front camera and back camera and its properties can be obtained from CameraCharacterstics class.
