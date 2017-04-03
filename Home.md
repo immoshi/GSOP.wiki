@@ -43,9 +43,13 @@ This class is used to record video from the camera.
 Camera2 works in the following way:-
 
 1,CameraManager-We uses it to get all camera’s available in the device each having cameraId like front camera and back camera and its properties can be obtained from CameraCharacterstics class.
+
 2,CameraDevice- We can get camera device from cameraManager class by its id and perform related operations.
+
 3,CaptureRequest- Create a CaptureRequest from cameradevice to capture images.
+
 4,CameraCaptureSession- Create a CameraCaptureSession to get CaptureRequest’s from CameraDevice.
+
 5,CameraCaptureSession.CaptureCallback- It will provide all the capture session results.
 
 what is more:99% the frontal camera has id = "1", and the back camera id = "0" 
