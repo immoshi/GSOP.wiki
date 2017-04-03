@@ -48,7 +48,7 @@ MediaRecorder
 
 This class is used to record video from the camera.
 
-[My implement of camera2](https://github.com/immoshi/GSOP/blob/master/MyCamera2.java). The code shows my idea.but is cannot work.(I still not figure out the reason.I only have two days to accept this chanllenge since i am too late to know about GSoC,sooorry T_T). As the camera component is a no visable component, we can not used surfaceview to show, so i use SurfaceTexture instead.
+[My implement of camera2](https://github.com/immoshi/GSOP/blob/master/MyCamera2.java). The code shows my idea.but it cannot work.(I still not figure out the reason.I only have two days to accept this chanllenge since i am too late to know about GSoC, sooorry T_T). As the camera component is a no visable component, we can not used surfaceview to show, so i use SurfaceTexture instead.
 Camera2 works in the following way:-
 
 1,CameraManager-We uses it to get all camera’s available in the device each having cameraId like front camera and back camera and its properties can be obtained from CameraCharacterstics class.
